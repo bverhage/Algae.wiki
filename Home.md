@@ -7,7 +7,7 @@ There are four documents.
 
 DiffEquation.py \
 This document contains the differntial equation.
-The differential equation
+The differential equation is futher explained the Differential equation page.
 
 Execution.py \
 In this doucment uses The Numerical Differentialequation solver to solve the differential equation.
